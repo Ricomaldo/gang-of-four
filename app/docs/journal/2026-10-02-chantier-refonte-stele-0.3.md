@@ -1,8 +1,8 @@
 ---
 title: 'Chantier — Refonte de la stèle (vers 0.3)'
 created: '2026-10-02'
-updated: '2026-10-02'
-version: 0.1.1
+updated: '2026-11-11'
+version: 0.2.0
 status: active
 type: chantier
 ---
@@ -20,7 +20,7 @@ La partie obéit aux règles du jeu (`_commission/regles-jeu.pdf`) — le score,
 
 ## Le constat
 
-Pierre : « Feuille finale pas clair » = la stèle (`journal-pierre`, FP-09). Eric la trouve aussi peu claire. Capture du 02/10 (simulateur, 7 parties de démo) : trois joueurs à 2 parties gagnées, Bruno champion par les manches — la règle marche, **rien à l'écran ne le dit** ; en-têtes `P▲ P▼ M▲ M▼` sans clé. En interne aussi c'était flou : la doc se contredisait sur les branlées (réglé → contrat A2).
+Pierre : « Feuille finale pas clair » = la stèle (`journal-pierre`, FP-09). Eric la trouve aussi peu claire. Capture du 02/10 (simulateur, 7 parties de démo — `2026-10-02-stele-0.2.0-capture.png`) : trois joueurs à 2 parties gagnées, Bruno champion par les manches — la règle marche, **rien à l'écran ne le dit** ; en-têtes `P▲ P▼ M▲ M▼` sans clé. En interne aussi c'était flou : la doc se contredisait sur les branlées (réglé → contrat A2).
 
 ## Décisions d'entrée (Eric, 02/10) — la conception part de là
 
@@ -32,9 +32,23 @@ Pierre : « Feuille finale pas clair » = la stèle (`journal-pierre`, FP-09). E
 - **Les branlées ne comptent pas** — signé (→ contrat A2).
 - Inchangé par la théorie, sauf piste contraire ci-dessous : deux trônes en miroir indépendants, le « monde étrange » proclamé, seuls les pôles comptent.
 
-## Pistes (non tranchées)
+## Décisions de forme (Eric, 11/11)
 
-### P1 — Pas de départage forcé : ex aequo assumés *(Eric, 02/10)*
+1. **Première vue = les trônes + un tableau synthétique simplifié** dont on **déduit** qui tient les trônes : l'écran montre la preuve, plus besoin de l'expliquer.
+2. **Ex aequo possibles** — P1 est **retenue** (ci-dessous). Un trône peut avoir plusieurs tenants ; seule une nouvelle partie les départage.
+3. **Les mots** — proposés ci-dessous, à valider.
+4. **Le tableau complet est repliable** (fermé par défaut).
+
+## Les mots — proposés (11/11, à valider par Eric)
+
+- **Trônes** : « le champion » / « le looser » (déjà à l'écran) ; à plusieurs : « les champions » / « les loosers », prénoms joints par « · ».
+- **Sous le trône** : « 2 parties gagnées » (remplace « parties pliées ») · « dernier 4 fois » (remplace « 4 fois dernier »).
+- **Tableau synthétique** (2 colonnes, les seules d'où se déduisent les trônes) : **« gagnées »** · **« dernier »**, sous un chapeau « parties ».
+- **Tableau complet, repliable** — libellé **« détails »** (même mot que le filtre de la feuille). Colonnes : « jouées » · « gagnées » · « dernier » · **« mains prises »** (ex-manches gagnées, « prendre la main ») · **« cartes données »** (ex-manches finies dernier : c'est le dernier de la main qui donne sa meilleure carte — la règle de la passe, dite dans la langue de la table).
+
+## Pistes
+
+### P1 — Pas de départage forcé : ex aequo assumés *(Eric, 02/10)* — **retenue le 11/11**
 
 Il peut y avoir **2 champions et 2 loosers, ou plus**. Le tie n'a pas besoin d'être forcé : si deux joueurs ont gagné autant de parties, ils sont **à égalité**, et **seule une nouvelle partie peut les départager**.
 
