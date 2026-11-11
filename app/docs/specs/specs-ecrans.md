@@ -36,7 +36,7 @@ ScoreGrid) :
 peut roamer (accueil, stèle) et *reprendre*.
 
 **Les 3 issues d'une partie** : **en cours** (pause → reprendre) · **annulée**
-(imprévu ; confirmation légère, à l'accueil ; **jamais archivée**) · **terminée**
+(imprévu ; confirmation légère, à l'accueil *(remplacé en 0.3 par A6 : reprendre / annuler vivent sur la stèle du gang — contrat 0.3)* ; **jamais archivée**) · **terminée**
 (à 100 → scellée → entre au vrac). Seules les terminées entrent dans la mémoire.
 
 ## Le Round — architecture
@@ -80,7 +80,7 @@ périmètre gelé). Ce qui vient des frictions réelles et **survit tel quel** :
   petit **▲** reste sur la pill du gagnant de manche.
 - **L'undo minimal** — couvert : corriger le **dernier score** (le crayon,
   dernière ligne éditable) · **annuler la partie** (accueil, confirmation
-  légère) · **éditer un prénom** en cours de partie — **geste signé (12/07) :
+  légère *(remplacé en 0.3 par A6 : reprendre / annuler vivent sur la stèle du gang — contrat 0.3)*) · **éditer un prénom** en cours de partie — **geste signé (12/07) :
   appui long sur la pill** → renommer (le long-press est libre depuis que le
   GOF vit au Gong ; tap = saisie, appui long = identité).
 - **Défaut flèche** (sens de jeu) : l'arc = **donnée à récolter** cet été, pas
@@ -124,7 +124,7 @@ rosters (4 prénoms, pas de nom de gang) + **temps relatif gros grain** (« hier
 **scroll vertical** si > 4) ; **noms longs → défilement horizontal** de la ligne ;
 tap un roster → sa stèle. États : *vierge* (« nouveau gang ? », liste en germe) ·
 *invite* (gangs connus) · *reprise* (reprendre / **annuler** avec confirmation
-légère).
+légère). *(remplacé en 0.3 par A6 : reprendre / annuler vivent sur la stèle du gang — contrat 0.3)*
 
 **Masquer un gang** *(décision 12/07)* : un roster se **masque** de la liste —
 ses feuilles **restent au vrac** (« n'oublie rien » : on ne détruit jamais la
@@ -140,14 +140,12 @@ restent possibles ; c'est le prix d'Identité = A (« aucune réconciliation »)
 ## La stèle & la feuille
 
 - **Stèle** : les **2 trônes** (✌️ le champion / 🐌 le looser — miroirs
-  indépendants ; **ex aequo assumés, aucun départage** depuis le 11/11 — contrat 0.3, A2/A3) + le détail par
-  joueur (parties, manches, branlées) + la **mention GOF** (« N gang-of-four
-  pendant cette partie ») + *on rejoue ?* + **`[partager]`** (la stèle se
+  indépendants ; **ex aequo assumés, aucun départage** depuis le 11/11 — contrat 0.3, A2/A3) + **révisé 11/11 (contrat 0.3, A3)** : tableau synthétique « parties : gagnées · dernier » + « détails » repliable ; branlées et mention GOF retirées (09/08) + *on rejoue ?* + **`[partager]`** (la stèle se
   partage à tout moment — cf. [[specs-partage]], périmètre B). Monde étrange
   (mêmes deux trônes) affiché tel quel. **Polish (11/08) :** entête = titre
   **« Palmarès du gang »** (le roster répété retiré) ; **☞ seulement sur le trône**
-  (retiré du tableau détail) ; **symétrie des couleurs** — le **P▲ du champion**
-  et le **P▼ du looser** en rougeClair ; la liste **« LES PARTIES »** porte le
+  (retiré du tableau détail) ; **symétrie des couleurs** — la valeur « gagnées » des champions
+  et « dernier » des loosers en rougeClair (ex-P▲ / P▼) ; la liste **« LES PARTIES »** porte le
   **lieu** et **surligne la plus récente** (repère du flux *consulter*).
 - **Feuille** : grille manche × joueur, cellules = **scores de manche** (le
   cumul vit sur la ligne total — **sans label « TOT »**, 11/08 — et les pills) ;
@@ -186,7 +184,7 @@ restent possibles ; c'est le prix d'Identité = A (« aucune réconciliation »)
   **uniquement** dans le Gong du Round. Le mot **GANG** = l'app → l'accueil
   (disque-GANG) et les titres.
 - **Marques typographiques** (remplacent les emojis stock) : ☞ le looser · ▲▼
-  standing (pris / rendu) · la **marque branlée = ‡** (petite) · **‡‡** (grosse) —
+  standing (pris / rendu ; retirés de la stèle en 0.3, le ▲ du gagnant de manche reste sur la pill) · la **marque branlée = ‡** (petite) · **‡‡** (grosse) —
   la croix de branlée, gravée sur la cellule du donneur dans la feuille, cumulable
   sur la stèle (fait d'armes comptabilisé, froid) ; rendu fin à l'écran.
   **Décidé (18/07) : ‡ supersede l'encoche `/` `//`** (spec placard, ok Eric) —

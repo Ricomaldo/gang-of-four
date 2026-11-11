@@ -36,7 +36,7 @@ Toutes calculées **sur les parties `terminee` du gang uniquement** (le vrac fil
 | Partie perdue | 💩 *(ex-❌)* | nb de parties perdues (`gameLoser`) |
 | Branlée donnée | **l'encoche** `/` `//` | **+1 au donneur** (le joueur à 0 de la manche-branlée, `detectBranlee` — cf. [[logique-comptage]]) ; les preneurs par déduction, leur honte se lit dans la feuille |
 
-**Titres (un seul porteur, dérivés des compteurs) — miroirs indépendants** (cf. signature/palmares.md)
+**Titres (ex aequo assumés depuis le 11/11 : un titre peut avoir plusieurs porteurs ; dérivés des compteurs) — miroirs indépendants** (cf. signature/palmares.md)
 
 | Titre | Marque | Attribution |
 |---|---|---|
@@ -76,8 +76,8 @@ Le payload joueur reste `{ id, couleur, prenom }` — **aucun embryon d'identit�
 Les stats vivent dans **la stèle** (cf. signature/ecrans/03-stele) — le monument d'un gang, atteint à froid (accueil → tap un roster) ou à chaud (fin de partie → consulter). Fini le bas de `ScoreGrid` et la `statsZone` du `SetupScreen` (écrans dissous).
 
 - **Les 2 trônes** en tête — ✌️ champion / 🐌 looser, miroirs indépendants ; le **monde étrange** (même joueur sur les deux) est **proclamé**, pas caché.
-- **Le détail par joueur** — 🏆 💩 ⭐️ 💥 + **branlées** (seuls les pôles comptent ; le milieu = rien).
-- **La mention GOF** — le nb de GOF global par partie, jamais par joueur (rendu à caler — cf. reshape §fourches pt 6).
+- **Le détail par joueur** — *révisé 11/11 (contrat 0.3, A3)* : tableau synthétique « parties : gagnées · dernier » + « détails » repliable (« parties : jouées · gagnées · dernier » + « mains : prises · dernier ») ; plus de branlées (retirées le 09/08). Seuls les pôles comptent.
+- ~~La mention GOF~~ — retirée de la stèle le 09/08.
 - La feuille (modale) reste le *ledger par partie* ; la stèle fige le palmarès du gang.
 
 **État vide** (gang sans partie terminée) : placeholder invitant, pas technique (formule au copy-deck). Bascule automatique dès la 1ʳᵉ partie scellée.

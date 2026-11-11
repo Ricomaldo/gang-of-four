@@ -79,7 +79,7 @@ Le statut couvre les **3 issues** (cf. signature/reshape.md §IA) : **seule la t
 
 > **« session » = nom d'entité interne uniquement** — le mot est **interdit dans le copy visible** (l'utilisateur lit « Établi · 8 juin », jamais « session »), cf. `signature/reshape.md` §fourches pt 9.
 
-**Point de bascule** : une partie rejoint le vrac au game-over (cumul ≥ 100), scellée. L'annulation la jette (confirm légère à l'accueil), sans trace.
+**Point de bascule** : une partie rejoint le vrac au game-over (cumul ≥ 100), scellée. L'annulation la jette (confirm légère à l'accueil ; en 0.3, sur la stèle du gang — contrat 0.3, A6), sans trace.
 
 ## Démarrage — pas d'écran séparé
 

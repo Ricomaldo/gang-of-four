@@ -9,7 +9,7 @@ type: chantier
 
 # Chantier — Refonte de la stèle (vers 0.3)
 
-**Statut (11/11) : conception consommée → contrat 0.3, A2 (domaine) + A3 (écran).** Ce fichier reste la trace de l'étude ; il ne fait plus foi pour le code. Seul reste ouvert le **canal visuel** (code direct dans le placard, ou brief Claude Design d'abord), à confirmer par Eric.
+**Statut (11/11) : conception consommée → contrat 0.3, A2 (domaine) + A3 (écran).** Ce fichier reste la trace de l'étude ; il ne fait plus foi pour le code. Canal visuel tranché par Eric le 11/11 : **direct**, dans le placard, sans brief Claude Design.
 
 **Ce que c'était :** le lieu d'étude de la refonte de la stèle. Ici vivent le constat, les décisions d'entrée et les **pistes** — rien n'y est codable. Quand Eric déclare la conception tranchée, le résultat s'écrit en article codable au contrat (`2026-10-01-passe-0.3.md`, A3), pas avant.
 **Source :** `FP-09` (`_commission/journal-pierre.md`) · théorie : `signature/ecrans/03-stele.md`, `signature/palmares.md`, `specs/specs-stats.md`.
@@ -38,10 +38,10 @@ Pierre : « Feuille finale pas clair » = la stèle (`journal-pierre`, FP-09). E
 
 1. **Première vue = les trônes + un tableau synthétique simplifié** dont on **déduit** qui tient les trônes : l'écran montre la preuve, plus besoin de l'expliquer.
 2. **Ex aequo possibles** — P1 est **retenue** (ci-dessous). Un trône peut avoir plusieurs tenants ; seule une nouvelle partie les départage.
-3. **Les mots** — proposés ci-dessous, à valider.
+3. **Les mots** — validés par Eric le 11/11 (ci-dessous).
 4. **Le tableau complet est repliable** (fermé par défaut).
 
-## Les mots — proposés (11/11, à valider par Eric)
+## Les mots — validés (11/11)
 
 - **Trônes** : « le champion » / « le looser » (déjà à l'écran) ; à plusieurs : « les champions » / « les loosers », prénoms joints par « · ».
 - **Sous le trône** : « 2 parties gagnées » (remplace « parties pliées ») · « dernier 4 fois » (remplace « 4 fois dernier »).
@@ -65,4 +65,4 @@ Il peut y avoir **2 champions et 2 loosers, ou plus**. Le tie n'a pas besoin d'�
 - Le mot exact de chaque titre et compteur, dans la langue de la table.
 - Si et comment l'égalité / le départage se lit à l'écran (lié à P1).
 - Les emoji.
-- Canal pressenti : Claude Design (comme le placard).
+- ~~Canal pressenti : Claude Design~~ — tranché : direct (11/11).
