@@ -46,7 +46,7 @@ Pierre : « Feuille finale pas clair » = la stèle (`journal-pierre`, FP-09). E
 - **Trônes** : « le champion » / « le looser » (déjà à l'écran) ; à plusieurs : « les champions » / « les loosers », prénoms joints par « · ».
 - **Sous le trône** : « 2 parties gagnées » (remplace « parties pliées ») · « dernier 4 fois » (remplace « 4 fois dernier »).
 - **Tableau synthétique** (2 colonnes, les seules d'où se déduisent les trônes) : **« gagnées »** · **« dernier »**, sous un chapeau « parties ».
-- **Tableau complet, repliable** — libellé **« détails »** (même mot que le filtre de la feuille). Colonnes : « jouées » · « gagnées » · « dernier » · **« mains prises »** (ex-manches gagnées, « prendre la main ») · **« cartes données »** (ex-manches finies dernier : c'est le dernier de la main qui donne sa meilleure carte — la règle de la passe, dite dans la langue de la table).
+- **Tableau complet, repliable** — libellé **« détails »** (même mot que le filtre de la feuille). Deux groupes sous chapeau : **« parties »** (« jouées » · « gagnées » · « dernier ») et **« mains »** (« prises » · « dernier » — les fois premier / dernier d'une main). *Correction d'Eric (11/11) : « cartes données » écarté — ce qui compte, c'est le nombre de fois premier et dernier, pas les cartes.*
 
 ## Pistes
 
