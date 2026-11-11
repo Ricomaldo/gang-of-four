@@ -1,8 +1,8 @@
 ---
 title: GANG — Specs écrans (IA, architecture, thème)
 created: '2026-07-12'
-updated: '2026-07-13'
-version: 0.2.2
+updated: '2026-11-11'
+version: 0.2.3
 status: active
 type: specs
 ---
@@ -140,7 +140,7 @@ restent possibles ; c'est le prix d'Identité = A (« aucune réconciliation »)
 ## La stèle & la feuille
 
 - **Stèle** : les **2 trônes** (✌️ le champion / 🐌 le looser — miroirs
-  indépendants, « en titre reste » dérivé **par rejeu** du vrac) + le détail par
+  indépendants ; **ex aequo assumés, aucun départage** depuis le 11/11 — contrat 0.3, A2/A3) + le détail par
   joueur (parties, manches, branlées) + la **mention GOF** (« N gang-of-four
   pendant cette partie ») + *on rejoue ?* + **`[partager]`** (la stèle se
   partage à tout moment — cf. [[specs-partage]], périmètre B). Monde étrange

@@ -1,0 +1,10 @@
+# Ouvre la stèle du gang de démo depuis l'accueil (après sim-seed.sh).
+# Tap par position : le texte du gang vit dans un ScrollView horizontal que Maestro
+# ne résout pas en élément tappable. Position = 1re ligne de « MES GANGS »
+# (seule ligne avec le seed de démo), calée sur iPhone 17.
+# Usage : maestro test scripts/maestro-stele.yaml
+appId: com.irim.gangoffour
+---
+- tapOn:
+    point: "40%,76%"
+- waitForAnimationToEnd

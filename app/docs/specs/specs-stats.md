@@ -1,8 +1,8 @@
 ---
 title: GANG — Specs stats & frontière P1/P2
 created: 2026-07-07
-updated: '2026-10-02'
-version: 0.2.3
+updated: '2026-11-11'
+version: 0.3.0
 status: active
 type: specs
 ---
@@ -40,10 +40,10 @@ Toutes calculées **sur les parties `terminee` du gang uniquement** (le vrac fil
 
 | Titre | Marque | Attribution |
 |---|---|---|
-| Champion *(ex-« Leader »)* | ✌️ | le plus de 🏆 **seuls** ; départage : ⭐️ manches → **le tenant reste** (dérivé par rejeu). **Jamais le 💩.** |
-| Looser | 🐌 | **miroir strict** : le plus de 💩 **seuls** ; départage : 💥 manches perdues → **le tenant reste** (par rejeu). **Jamais le 🏆.** |
+| Champion *(ex-« Leader »)* | ✌️ | **tous** ceux qui ont le plus de 🏆 — **ex aequo assumés, aucun départage** (11/11). **Jamais le 💩.** |
+| Looser | 🐌 | **miroir strict** : **tous** ceux qui ont le plus de 💩 — ex aequo, aucun départage. **Jamais le 🏆.** |
 
-Les départages **croisés sont supprimés** (l'ancien « ✌️ départagé par moins de ❌ » interdisait le **monde étrange** — même joueur champion *et* looser, résultat **assumé**, cf. signature/palmares.md). Titres décernés **dès la 1ʳᵉ partie terminée** (pas de seuil). À 1 partie : champion = vainqueur, looser = dernier, les autres sans titre. Tie-break = **tenant par rejeu** (plus de « premier vu l'emporte »). **Les branlées n'entrent dans aucun départage** (`palmares.md`, 31/07 ; signé par Eric le 02/10 — le code `stats.ts` les compte encore → contrat 0.3, A2).
+Les départages **croisés sont supprimés** (l'ancien « ✌️ départagé par moins de ❌ » interdisait le **monde étrange** — même joueur champion *et* looser, résultat **assumé**, cf. signature/palmares.md). Titres décernés **dès la 1ʳᵉ partie terminée** (pas de seuil). À 1 partie : champion = vainqueur, looser = dernier, les autres sans titre. **Aucun départage (11/11)** : à égalité, les deux (ou plus) portent le titre ; seule une nouvelle partie les sépare — le « tenant par rejeu » et le départage par les manches sont caducs. Les branlées n'entrent dans rien. Code : contrat 0.3, A2 (`champions` / `loosers` en tableaux).
 
 ## Identité — agrégation par prénom, roster-scoped
 
@@ -66,7 +66,7 @@ Le payload joueur reste `{ id, couleur, prenom }` — **aucun embryon d'identit�
 
 ## Le code
 
-- **`domain/stats.ts`** — module **pur** (existe), agrège les `GameArchive` `terminee`. ⚠️ Il **croise les pôles** aujourd'hui (✌️ départagé par « moins de 💩 », 🐌 par « moins de 🏆 ») → **à corriger** en miroirs indépendants (cf. [[logique-comptage]], signature/palmares.md), sinon le monde étrange reste interdit. Portée à migrer : soirée → **gang** (filtrage du vrac).
+- **`domain/stats.ts`** — module **pur** (existe), agrège les `GameArchive` `terminee`. Miroirs indépendants et portée gang : faits (lot 0, juillet). Titres ex aequo : contrat 0.3, A2.
 - **`roundLastPlace` / `gameLoser`** — **existent** dans `winner.ts` (cf. [[logique-comptage]], retard spec/code résorbé).
 - **`detectBranlee(round)`** — à ajouter : `null | 'petite' | 'grosse'`, seuils ~30/~45 sur le total distribué de la manche (cf. [[logique-comptage]], [[cas-reference-score]]).
 - **`Game` / `GameArchive`** — `id` + `leagueId` (voir base du relai) + `gofCount` ([[modele-donnees]]).

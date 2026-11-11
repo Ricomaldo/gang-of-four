@@ -9,6 +9,11 @@ type: fiche-ecran
 
 # GANG — La stèle (le palmarès d'un gang)
 
+> ⚠️ **Dépassée pour la 0.3 (11/11).** Cette fiche de juillet (emoji, colonnes, départage
+> unique) ne fait plus foi : la stèle 0.3 est décrite par le **contrat 0.3, A3**
+> (`journal/2026-10-01-passe-0.3.md`), issu du chantier `journal/2026-10-02-chantier-refonte-stele-0.3.md`.
+> Restent valables : le rôle (le monument du gang), les deux trônes en miroir, le monde étrange.
+
 > **Fiche-écran niveau wireframe — pour le brief Claude Design.** Design source :
 > `reshape.md` (le gravé) + `palmares.md` (les trophées & règles).
 

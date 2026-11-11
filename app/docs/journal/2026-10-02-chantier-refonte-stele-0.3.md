@@ -2,14 +2,16 @@
 title: 'Chantier — Refonte de la stèle (vers 0.3)'
 created: '2026-10-02'
 updated: '2026-11-11'
-version: 0.2.0
+version: 0.3.0
 status: active
 type: chantier
 ---
 
 # Chantier — Refonte de la stèle (vers 0.3)
 
-**Ce que c'est :** le lieu d'étude de la refonte de la stèle. Ici vivent le constat, les décisions d'entrée et les **pistes** — rien n'y est codable. Quand Eric déclare la conception tranchée, le résultat s'écrit en article codable au contrat (`2026-10-01-passe-0.3.md`, A3), pas avant.
+**Statut (11/11) : conception consommée → contrat 0.3, A2 (domaine) + A3 (écran).** Ce fichier reste la trace de l'étude ; il ne fait plus foi pour le code. Seul reste ouvert le **canal visuel** (code direct dans le placard, ou brief Claude Design d'abord), à confirmer par Eric.
+
+**Ce que c'était :** le lieu d'étude de la refonte de la stèle. Ici vivent le constat, les décisions d'entrée et les **pistes** — rien n'y est codable. Quand Eric déclare la conception tranchée, le résultat s'écrit en article codable au contrat (`2026-10-01-passe-0.3.md`, A3), pas avant.
 **Source :** `FP-09` (`_commission/journal-pierre.md`) · théorie : `signature/ecrans/03-stele.md`, `signature/palmares.md`, `specs/specs-stats.md`.
 
 ## Doctrine (Eric, 02/10)
@@ -56,7 +58,8 @@ Il peut y avoir **2 champions et 2 loosers, ou plus**. Le tie n'a pas besoin d'�
 
 ## Ouvert (à concevoir, pas à coder)
 
-- **À mesurer : l'impact global du mot « manche ».** La règle « langue de la table » est posée pour la stèle, mais « manche » vit ailleurs dans l'app (au moins le cartouche du Round : « Saisie de la manche ») et dans les specs. Le chantier mesure où il apparaît à l'écran avant de décider s'il sort partout ou seulement de la stèle.
+- **Mesuré le 11/11** : hors de la stèle, une seule occurrence visible — le cartouche « Saisie de la manche » (`RoundScreen.tsx:361`) ; inchangée en 0.3 (contrat, HORS 0.3).
+- ~~À mesurer : l'impact global du mot « manche ».~~ La règle « langue de la table » est posée pour la stèle, mais « manche » vit ailleurs dans l'app (au moins le cartouche du Round : « Saisie de la manche ») et dans les specs. Le chantier mesure où il apparaît à l'écran avant de décider s'il sort partout ou seulement de la stèle.
 
 - Ce qui compte en première vue ; où vit le tableau complet.
 - Le mot exact de chaque titre et compteur, dans la langue de la table.

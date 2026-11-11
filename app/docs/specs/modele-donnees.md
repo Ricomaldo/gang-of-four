@@ -1,8 +1,8 @@
 ---
 title: GANG — Modèle de données
 created: '2026-07-04'
-updated: '2026-07-13'
-version: 0.2.2
+updated: '2026-11-11'
+version: 0.2.3
 status: active
 type: modele-donnees
 ---
@@ -57,7 +57,7 @@ Jaune pur écarté (illisible sur fond crème) → ambre. Les prénoms sont des 
 - `manchesGagnees` par joueur = compte de `gagnantManche` sur toutes les manches
 - le **gang** = le groupe des **4 prénoms triés**, dérivé par **filtrage du vrac** (« les 4 mêmes ») — pas d'objet gang stocké, pas d'id : identité = ensemble de prénoms, roster-scoped, **aucune réconciliation** (cf. signature/reshape.md §reste à signer, identité = A)
 - la **branlée** = dérivée **par manche** : total distribué sur la manche **≥ ~30 = petite**, **≥ ~45 = grosse** (seuils ajustables) ; le **donneur = le joueur à 0** ; détectée à la validation (cf. signature/branlee.md, seuils reshape §fourches pt 8)
-- les **titres ✌️/🐌** = dérivés **par rejeu** de l'historique complet du vrac (ordonné) — **rien de stocké**, y compris le « en titre reste » du départage (cf. signature/reshape.md §fourches tranchées 12/07, pt 2) ; miroirs **indépendants** (cf. signature/palmares.md)
+- les **titres ✌️/🐌** = dérivés des compteurs du vrac — **rien de stocké** ; **ex aequo assumés, aucun départage** (11/11 : le « en titre reste » par rejeu est caduc — contrat 0.3, A2) ; miroirs **indépendants** (cf. signature/palmares.md)
 
 *Exception au « tout dérivé » : le **nb de GOF par partie** (`gofCount`, ci-dessus) est **stocké** — événement brut déclenché à la main, non dérivable.*
 

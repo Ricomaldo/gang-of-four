@@ -1,8 +1,8 @@
 ---
 title: 'GANG — Reshape (hub)'
 created: '2026-07-10'
-updated: '2026-07-13'
-version: 0.2.2
+updated: '2026-11-11'
+version: 0.2.3
 status: active
 type: reshape-hub
 ---
@@ -421,8 +421,8 @@ ne tient pas la saisie) · l'**aperçu feuille ≥ 2 manches + vierge**. → Sui
 
 1. **Le gravé = palier 1, local only** (AsyncStorage étendu — possible car zéro id
    joueur). La DB (P2) devient une *migration*, pas un prérequis.
-2. **« En titre reste » = dérivé par rejeu** de l'historique (le vrac est complet
-   et ordonné) — aucun état stocké, la règle « tout dérivé » survit.
+2. ~~**« En titre reste » = dérivé par rejeu** de l'historique (le vrac est complet
+   et ordonné) — aucun état stocké, la règle « tout dérivé » survit.~~ *Caduc (11/11) : ex aequo assumés, aucun départage — contrat 0.3, A2. « Tout dérivé » survit.*
 3. **Tap-saisie = les pills uniquement.** La ligne vierge de la feuille = écho
    visuel, pas une cible.
 4. **Cellules de la feuille = scores de manche** (on « voit quand on s'est losé »,

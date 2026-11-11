@@ -1,8 +1,8 @@
 ---
 title: 'GANG — Palmarès (trophées & règles)'
 created: '2026-07-10'
-updated: '2026-07-10'
-version: 0.2.1
+updated: '2026-11-11'
+version: 0.3.0
 status: draft
 type: palmares-rules
 ---
@@ -49,6 +49,13 @@ seule hantise » — le all-in habite les deux pôles).
 
 ## Départage
 
+**Révision (11/11) : plus aucun départage — ex aequo assumés.** Eric retient la
+piste P1 du chantier stèle : un trône revient à **tous** ceux qui ont le plus de
+🏆 (champion) ou de 💩 (looser) ; **seule une nouvelle partie départage**. Le
+départage par les manches et « le tenant en titre reste » ci-dessous sont
+**caducs**. Doctrine : *la partie se vérifie contre les règles, le palmarès se
+décide*. Code : contrat 0.3, A2.
+
 **Correction (31/07) : la branlée n'entre PAS dans le départage.** Eric tranche :
 elle n'a jamais été pensée pour être comptabilisée ou pondérée — « du fun gratuit
 pour l'animation de soirée ». Les lignes ci-dessous et §La branlée dans le
@@ -65,8 +72,7 @@ point ; corrigées.
 - `stats.ts` **croise les pôles aujourd'hui** (✌️ départagé par « moins de 💩 »,
   l.92 ; 🐌 par « moins de 🏆 », l.101) → **à retirer** pour l'indépendance
   miroir, sinon le monde étrange reste interdit.
-- **« en titre reste » exige un état stocké** (qui porte le titre) — le palmarès
-  est *dérivé*, sans mémoire, aujourd'hui.
+- ~~**« en titre reste » exige un état stocké**~~ — caduc (11/11) : plus de tenant, ex aequo assumés.
 - Palmarès actuellement **scopé soirée** → **migrer vers gang** (roster,
   inter-sessions).
 

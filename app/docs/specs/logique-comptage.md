@@ -1,8 +1,8 @@
 ---
 title: GANG — Logique de comptage, noms de fonctions
 created: '2026-07-04'
-updated: '2026-07-12'
-version: 0.2.1
+updated: '2026-11-11'
+version: 0.2.2
 status: active
 type: logique
 ---
@@ -88,10 +88,10 @@ Sur le **total distribué de la manche** (somme des scores de manche des 4 joueu
 
 ## Fonctions de titres — miroirs indépendants
 
-Les titres ✌️/🐌 sont **deux classements indépendants, en miroir** (cf. signature/palmares.md) — **dérivés par rejeu** de l'historique complet du vrac, rien de stocké :
+Les titres ✌️/🐌 sont **deux classements indépendants, en miroir** (cf. signature/palmares.md) — dérivés des compteurs du vrac, rien de stocké. **Révision 11/11 : ex aequo assumés, aucun départage** — un titre = **tous** les prénoms au maximum (contrat 0.3, A2 : `champions` / `loosers` en tableaux). Les lignes ci-dessous (départage par manches, branlées, tenant) sont **caduques** :
 
 - **✌️ (champion)** — calculé sur les **🏆 seuls** ; départage : 🏆 → ⭐️ manches → **branlées données** → **le tenant reste** (dérivé par rejeu : à égalité totale, on ne détrône pas). **Jamais le 💩.**
 - **🐌 (looser, miroir strict)** — calculé sur les **💩 seuls** ; départage : 💩 → 💥 manches perdues → **branlées prises** → **le tenant reste** (par rejeu). **Jamais le 🏆.**
 
-⚠️ **`stats.ts` actuel croise les pôles** (✌️ départagé par « moins de 💩 », 🐌 par « moins de 🏆 ») → **à corriger** pour l'indépendance miroir, sinon le monde étrange (même joueur ✌️ *et* 🐌) reste interdit.
+~~⚠️ **`stats.ts` actuel croise les pôles** (✌️ départagé par « moins de 💩 », 🐌 par « moins de 🏆 ») → **à corriger** pour l'indépendance miroir, sinon le monde étrange (même joueur ✌️ *et* 🐌) reste interdit.~~ *(corrigé au lot 0, juillet)*
 → doit satisfaire : la section « Cas — titres miroirs » de [[cas-reference-score]].

@@ -1,8 +1,8 @@
 ---
 title: GANG — Cas de référence, logique de score
 created: '2026-07-04'
-updated: '2026-07-13'
-version: 0.2.3
+updated: '2026-11-11'
+version: 0.2.4
 status: active
 type: cas-reference
 ---
@@ -118,12 +118,14 @@ Un gang, 4 parties terminées :
 | 💩 parties perdues | 2 | 0 | 1 | 1 |
 | ⭐️ manches gagnées | 9 | 6 | 3 | 2 |
 
-- **✌️** : égalité 🏆 (Marc 2 = Léa 2) → départage ⭐️ : Marc 9 > Léa 6 → **Marc champion**. Ses 2 💩 ne le pénalisent **jamais**.
+- **✌️** : égalité 🏆 (Marc 2 = Léa 2) → **Léa et Marc champions, ex aequo** (révision 11/11 : plus de départage par les ⭐️ — contrat 0.3, A2). Les 2 💩 de Marc ne le pénalisent **jamais**.
 - **🐌** : le plus de 💩 → Marc (2) → **Marc looser**. Ses 2 🏆 ne le rachètent **jamais**.
-- **Monde étrange** : Marc tient **les deux trônes** — le all-in haute-variance. Résultat attendu.
+- **Monde étrange** : Marc tient **les deux trônes** (champion ex aequo avec Léa, looser seul) — le all-in haute-variance. Résultat attendu.
 - *Contre-exemple de l'ancien code croisé (`stats.ts`, à corriger)* : ✌️ départagé par « moins de 💩 » aurait donné Léa — **faux** désormais.
 
-## Cas — le tenant reste (départage « par rejeu »)
+## ~~Cas — le tenant reste (départage « par rejeu »)~~ — **caduc (11/11)**
+
+> Remplacé par les ex aequo : à égalité, les deux portent le titre ; seule une nouvelle partie départage. Avec l'exemple ci-dessous, après P2 : **Léa et Marc champions**. Le nouveau cas de référence vit dans le contrat 0.3, A2 (bloc « ex aequo »). Texte d'origine conservé pour la trace.
 
 Contrat de la dérivation des titres par rejeu ([[logique-comptage]] §titres,
 `stats.ts` `updateTenant`) : on **rejoue le vrac dans l'ordre chronologique**
